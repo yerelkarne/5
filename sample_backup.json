@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "lessons": [
+    {"id": 1, "name": "Matematik", "createdAt": 1710000000000}
+  ],
+  "topics": [
+    {"id": 1, "lessonId": 1, "name": "Fonksiyonlar"}
+  ],
+  "questionLogs": [
+    {"id": 1, "date": "2024-10-01", "lessonId": 1, "topicId": 1, "total": 40, "correct": 30, "wrong": 8, "blank": 2, "createdAt": 1710000000000}
+  ],
+  "books": [
+    {"id": 1, "title": "Atomik Alışkanlıklar", "author": "James Clear", "totalPages": 352}
+  ],
+  "readingLogs": [
+    {"id": 1, "date": "2024-10-01", "bookId": 1, "pages": 20, "createdAt": 1710000000000}
+  ],
+  "homework": [
+    {"id": 1, "lessonId": 1, "topicId": 1, "title": "Fonksiyon testleri", "detail": "Test çöz", "dueDate": "2024-10-05", "status": "Yapılıyor", "priority": "Orta", "createdAt": 1710000000000}
+  ],
+  "mockExams": [
+    {"id": 1, "name": "TYT 1", "date": "2024-10-01", "durationMin": 135}
+  ],
+  "mockExamResults": [
+    {"id": 1, "mockExamId": 1, "lessonId": 1, "correct": 30, "wrong": 8, "blank": 2}
+  ],
+  "dailyGoals": [
+    {"id": 1, "date": "2024-10-01", "goalQuestions": 80, "goalPages": 40, "goalPomodoroMinutes": 120}
+  ],
+  "pomodoroSessions": [
+    {"id": 1, "startTime": 1710000000000, "durationMin": 25, "lessonId": 1, "topicId": 1}
+  ]
+}
